@@ -1,15 +1,24 @@
 body{
-    background: var(--ws-body-color);
+    background: var(--rb-body-color);
 }
 
 .bg-wscolor{
-    background-color: var(--ws-bg-color);
+    background-color: var(--rb-bg-color);
 }
 
 h1, h2{
-    color: var(--ws-fg-color);
+    color: var(--rb-fg-color);
 }
 
 p{
-    color: var(--ws-bg-color);
+    color: var(--rb-bg-color);
+}
+
+.btn-aviso{
+    background-color: var(--rb-btn-aviso-bg-color);
+}
+
+.btn-aviso:hover{
+    background-color: var(--rb-btn-aviso-hover-color);
+    color: var(--rb-fg-color);
 }

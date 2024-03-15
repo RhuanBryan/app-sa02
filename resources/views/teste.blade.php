@@ -21,7 +21,7 @@
 </ul>
 
 <div class="text-center">
-<a class="btn btn-primary my-3" href="{{ route ('inicio')}}">Voltar para o inicio</a>
+<a class="btn btn-aviso my-3" href="{{ route ('inicio')}}">Voltar para o inicio</a>
 </div>
 
 </div>
