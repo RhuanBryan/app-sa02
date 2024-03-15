@@ -5,3 +5,11 @@ $body-bg: #f8fafc;
 $font-family-sans-serif: 'Nunito', sans-serif;
 $font-size-base: 0.9rem;
 $line-height-base: 1.6;
+
+//Variáveis personalizadas
+:root{
+    --ws-bg-color: #4f67d3;
+    --ws-fg-color: #5f7924;
+    --ws-border-color: #b63f3f;
+    --ws-body-color: #cacaca;
+}
