@@ -13,7 +13,8 @@ class DisciplinaController extends Controller
      */
     public function index()
     {
-        //
+        $disciplinas = \App\Models\Disciplina::all();
+        return view('disciplinas', ['disciplinas' => $disciplinas]);
     }
 
     /**

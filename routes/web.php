@@ -10,7 +10,7 @@ Route::get('/teste', [\App\Http\Controllers\TesteController::class, 'index']) ->
 
 Auth::routes();
 
-Route::get('/home', [App\Http\Controllers\HomeController::class, 'index'])->name('home');
+Route::get('/disciplinas', [App\Http\Controllers\DisciplinaController::class, 'index'])->name('disciplinas');
 
 Auth::routes();
 
