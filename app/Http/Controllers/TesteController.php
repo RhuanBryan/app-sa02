@@ -11,7 +11,7 @@ class TesteController extends Controller
      */
     public function index()
     {
-        $nome = "Rhuan Bryan";
+    $nome = "Rhuan Bryan";
     $minhasDisciplinas = [
         'Desenvolvimento de Sistemas',
         'Banco de Dados com MySQL',
