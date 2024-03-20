@@ -5,6 +5,7 @@ namespace App\Http\Controllers;
 use App\Models\Disciplina;
 use App\Http\Requests\StoreDisciplinaRequest;
 use App\Http\Requests\UpdateDisciplinaRequest;
+use Illuminate\Http\Request;
 
 class DisciplinaController extends Controller
 {
@@ -44,9 +45,11 @@ class DisciplinaController extends Controller
     /**
      * Show the form for editing the specified resource.
      */
-    public function edit(Disciplina $disciplina)
+    public function edit(Request $request)
     {
-        //
+        $disciplina = \App\Models\Disciplina::find($request -> id);
+        // dd($disciplina);
+        return view('form-disciplina', [ 'disciplina' => $disciplina ]);
     }
 
     /**

@@ -12,6 +12,10 @@ Auth::routes();
 
 Route::get('/disciplinas', [App\Http\Controllers\DisciplinaController::class, 'index'])->name('disciplinas');
 
+Route::get('/editar', [App\Http\Controllers\DisciplinaController::class, 'edit'])->name('editar');
+
+Route::put('/atualizar', [App\Http\Controllers\DisciplinaController::class, 'update'])->name('atualizar');
+
 Auth::routes();
 
 Route::get('/home', [App\Http\Controllers\HomeController::class, 'index'])->name('home');
