@@ -4,10 +4,10 @@
 
 <div class="container">
 
-    <form class="card" action="{{route('atualizar')}}" method="POST">
+    <form class="card" action="{{route('atualizar', [ 'disciplina' => $disciplina ] )}}" method="POST">
 
-        @crlf
         @method('PUT')
+        @csrf
 
         <div class="card-header">
             <div class="card-title">

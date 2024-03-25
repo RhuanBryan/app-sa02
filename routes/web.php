@@ -16,6 +16,10 @@ Route::get('/editar', [App\Http\Controllers\DisciplinaController::class, 'edit']
 
 Route::put('/atualizar', [App\Http\Controllers\DisciplinaController::class, 'update'])->name('atualizar');
 
+Route::put('/incluir', [App\Http\Controllers\DisciplinaController::class, 'store'])->name('incluir.disciplina');
+
+Route::get('disciplina/{id}/delete', [App\Http\Controllers\DisciplinaController::class, 'destroy'])->name('disciplina.delete');
+
 Auth::routes();
 
 Route::get('/home', [App\Http\Controllers\HomeController::class, 'index'])->name('home');

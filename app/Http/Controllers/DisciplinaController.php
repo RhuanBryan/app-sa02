@@ -23,7 +23,7 @@ class DisciplinaController extends Controller
      */
     public function create()
     {
-        //
+        return view('form-incluir-disciplina');
     }
 
     /**
@@ -31,7 +31,9 @@ class DisciplinaController extends Controller
      */
     public function store(StoreDisciplinaRequest $request)
     {
-        //
+        $disciplina = new \App\Models\Disciplina;
+        $disciplina -> create([ 'disciplina' => $request -> disciplina ]);
+        return Redirect() -> route('disciplinas');
     }
 
     /**
@@ -55,9 +57,9 @@ class DisciplinaController extends Controller
     /**
      * Update the specified resource in storage.
      */
-    public function update(UpdateDisciplinaRequest $request, Disciplina $disciplina)
+    public function update(Request $request, Disciplina $disciplina)
     {
-        //
+        dd(request);
     }
 
     /**
@@ -65,6 +67,9 @@ class DisciplinaController extends Controller
      */
     public function destroy(Disciplina $disciplina)
     {
-        //
+        $disciplina = \App\Models\Disciplinas::find($id);
+        $disciplina -> delete();
+
+        
     }
 }
